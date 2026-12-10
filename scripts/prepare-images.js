@@ -21,3 +21,5 @@ console.log('Verified images prepared:',prepared);
 await import('./prepare-fastec190-images.js');
 
 await import('./prepare-list203-images.js');
+
+await import('./prepare-list210-images.js');

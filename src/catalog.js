@@ -116,7 +116,7 @@ export function serializeVariant(variant, { assetUrl, prices }) {
   const extra=supplementalPhoto(variant);
   return { ...variant, codigo: formatSupplierCode(variant.codigo), precio_pesos: prices ? variant.precio_pesos : null,
     precio_usd: prices ? variant.precio_usd : null, imagenes: variantPhotoPaths(variant).map(assetUrl),
-    imagen_ilustrativa: extra?.illustrative ?? false };
+    imagen_ilustrativa: extra?.illustrative ?? ['3162','3165','2137','3169'].includes(formatSupplierCode(variant.codigo)) };
 }
 
 export function normalizeCodeQuery(value) {

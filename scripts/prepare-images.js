@@ -23,3 +23,5 @@ await import('./prepare-fastec190-images.js');
 await import('./prepare-list203-images.js');
 
 await import('./prepare-list210-images.js');
+
+await import('./prepare-list215-images.js');
